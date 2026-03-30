@@ -150,7 +150,7 @@ Scan QR sekali lagi, setelah itu bot sudah siap digunakan! 🎉
 | Perintah | Fungsi |
 |---|---|
 | `halo` | Bot menyapa balik |
-| `!ping` | Bot membalas "pong!" |
+| `!ping` | Bot membalas "Pong, Mari Mulai Percakapan" |
 | `!tambah NamaTugas\|YYYY-MM-DD HH:MM` | Tambah tugas baru |
 | `!list` | Lihat semua tugas |
 | `!hapus ID` | Hapus tugas berdasarkan ID |
