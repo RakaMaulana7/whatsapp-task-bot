@@ -255,7 +255,3 @@ pm2 startup
 ```
 
 ---
-
-## 📄 Lisensi
-
-MIT License
